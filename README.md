@@ -35,7 +35,7 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.0.0 (2026-12-09)
 - (skvarel) Added: New iconset (seasonal)
 
 ### 1.42.2 (2026-07-05)
@@ -49,9 +49,6 @@
 
 ### 1.41.0 (2026-05-24)
 - (skvarel) Added: New icons (star and gear filled)
-
-### 1.40.1 (2026-05-24)
-- (skvarel) Fixed: Issue repo-checker [W8917]
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)

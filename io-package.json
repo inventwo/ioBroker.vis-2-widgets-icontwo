@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "1.42.2",
+    "version": "2.0.0",
     "news": {
+      "2.0.0": {
+        "en": "Added: New iconset (seasonal)",
+        "de": "Neu: Neues Iconset (saisonal)",
+        "ru": "Добавлено: Новый набор иконок (сезонный)",
+        "pt": "Adicionado: novo ícone (sazonal)",
+        "nl": "Toegevoegd: Nieuwe iconset (seizoensgebonden)",
+        "fr": "Ajouté : New iconset (saisonnier)",
+        "it": "Aggiunto: nuovo iconset",
+        "es": "Añadido: Nuevo iconoset (de temporada)",
+        "pl": "Dodano: Nowy ikonset (sezonowy)",
+        "uk": "Додано: Нова іконка (сезонна)",
+        "zh-cn": "新增：新图标集（季节性）"
+      },
       "1.42.2": {
         "en": "Fixed: Repository checker warning W3048 (test-command override removed, added test:package)",
         "de": "Behoben: Warnung W3048 des Repository-Prüfers (Testbefehl-Überschreibung entfernt, Test:Paket hinzugefügt)",
@@ -80,19 +93,6 @@
         "pl": "Dodano: Nowe ikony (osoby wypełnione)",
         "uk": "Доданий: Нові ікони (наповнені народами)",
         "zh-cn": "添加: 新图标( 填充人员)"
-      },
-      "1.39.0": {
-        "en": "Added: New Icons (people & map filled)",
-        "de": "Hinzugefügt: Neue Icons (Personen und Karte gefüllt)",
-        "ru": "Добавлено: Новые иконки (люди и карта заполнены)",
-        "pt": "Adicionado: Novos Ícones (pessoas & mapa preenchido)",
-        "nl": "Toegevoegd: Nieuwe pictogrammen (mensen & kaart gevuld)",
-        "fr": "Ajouté : Nouvelles icônes (personnes et carte remplies)",
-        "it": "Aggiunto: New Icons (persone e mappa riempita)",
-        "es": "Añadido: Nuevos iconos (pueblo & mapa lleno)",
-        "pl": "Dodano: Nowe ikony (ludzie & mapa wypełniona)",
-        "uk": "Доданий: Нові ікони (народи і карта заповнені)",
-        "zh-cn": "添加: 新建图标( 人和地图已填充)"
       }
     },
     "titleLang": {
