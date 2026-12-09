@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New iconset (seasonal)
+
 ### 1.42.2 (2026-07-05)
 - (skvarel) Fixed: Repository checker warning W3048 (test-command override removed, added test:package)
 
