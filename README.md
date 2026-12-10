@@ -35,7 +35,7 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.1.0 (2026-12-10)
 - (skvarel) Added: New seasonal icons (xmas, newyear, summer)
 
 ### 2.0.0 (2026-12-09)
@@ -49,9 +49,6 @@
 
 ### 1.42.0 (2026-05-31)
 - (skvarel) Added: New Icon (brands/github)
-
-### 1.41.0 (2026-05-24)
-- (skvarel) Added: New icons (star and gear filled)
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)

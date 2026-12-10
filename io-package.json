@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "news": {
+      "2.1.0": {
+        "en": "Added: New seasonal icons (xmas, newyear, summer)",
+        "de": "Hinzugefügt: Neue Saison-Icons (Weihnachten, Sommer)",
+        "ru": "Добавлено: Новые сезонные иконки (рождество, новый год, лето)",
+        "pt": "Adicionado: ícones sazonais (Natal, verão)",
+        "nl": "Toegevoegd: Nieuwe seizoenspictogrammen (Kerstmis, Nieuwjaar, zomer)",
+        "fr": "Ajouté : Nouvelles icônes de saison (Noël, nouvel an, été)",
+        "it": "Aggiunte: nuove icone stagionali (Natale, estate)",
+        "es": "Añadido: Nuevos iconos de temporada (Navidad, Año Nuevo)",
+        "pl": "Dodano: Nowe ikony sezonowe (Boże Narodzenie, Nowy Rok, Lato)",
+        "uk": "Додано: Нові сезонні іконки (Різдво, Новий рік, літо)",
+        "zh-cn": "新增：新的季节性图标（圣诞节、新年、夏季）"
+      },
       "2.0.0": {
         "en": "Added: New iconset (seasonal)",
         "de": "Neu: Neues Iconset (saisonal)",
@@ -80,19 +93,6 @@
         "pl": "Stała kontrola emisji [W8917]",
         "uk": "Виправлено проблему repo-checker [W8917]",
         "zh-cn": "固定发行回购检查器 [W8917]"
-      },
-      "1.40.0": {
-        "en": "Added: New Icons (people filled)",
-        "de": "Hinzugefügt: Neue Icons (Menschen gefüllt)",
-        "ru": "Новые иконы (люди заполнены)",
-        "pt": "Adicionado: Novos Ícones (pessoas preenchidas)",
-        "nl": "Toegevoegd: Nieuwe pictogrammen (mensen gevuld)",
-        "fr": "Ajouté: Nouvelles icônes (personnes remplies)",
-        "it": "Aggiunto: New Icons (persone riempite)",
-        "es": "Añadido: Nuevos iconos (personas llenas)",
-        "pl": "Dodano: Nowe ikony (osoby wypełnione)",
-        "uk": "Доданий: Нові ікони (наповнені народами)",
-        "zh-cn": "添加: 新图标( 填充人员)"
       }
     },
     "titleLang": {

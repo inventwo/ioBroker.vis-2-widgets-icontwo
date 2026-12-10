@@ -1,4 +1,7 @@
 # Older changes
+## 1.41.0 (2026-05-24)
+- (skvarel) Added: New icons (star and gear filled)
+
 ## 1.40.1 (2026-05-24)
 - (skvarel) Fixed: Issue repo-checker [W8917]
 
