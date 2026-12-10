@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New seasonal icons (xmas, newyear, summer)
+
 ### 2.0.0 (2026-12-09)
 - (skvarel) Added: New iconset (seasonal)
 
