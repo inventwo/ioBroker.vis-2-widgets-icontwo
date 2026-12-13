@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New icons (mower-solid, socket-solid)
+
 ### 2.1.0 (2026-12-10)
 - (skvarel) Added: New seasonal icons (xmas, newyear, summer)
 
