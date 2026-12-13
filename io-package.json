@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.1.0",
+    "version": "2.2.0",
     "news": {
+      "2.2.0": {
+        "en": "Added: New icons (mower-solid, socket-solid)",
+        "de": "Hinzugefügt: Neue Icons (Mower-Solid, Socket-Solid)",
+        "ru": "Добавлено: Новые значки (косилка-сплошная, розетка-сплошная)",
+        "pt": "Adicionado: novos ícones (corta-relva, soquete)",
+        "nl": "Toegevoegd: Nieuwe pictogrammen (stevig voor de maaier, stevig met een stopcontact)",
+        "fr": "Ajoutée : Nouvelles icônes (solides, robustes)",
+        "it": "Aggiunte: nuove icone (rasaerba, solida)",
+        "es": "Añadido: Nuevos iconos (cortacésped, enchufe)",
+        "pl": "Dodano: Nowe ikony (kosiarka-solidna, gniazda-solidna)",
+        "uk": "Додано: нові іконки (косарка-тверда, розетка-тверда)",
+        "zh-cn": "新增：新图标（割草机实心图标、插座实心图标）"
+      },
       "2.1.0": {
         "en": "Added: New seasonal icons (xmas, newyear, summer)",
         "de": "Hinzugefügt: Neue Saison-Icons (Weihnachten, Sommer)",
@@ -80,19 +93,6 @@
         "pl": "Dodano: Nowe ikony (gwiazda i bieg wypełniony)",
         "uk": "Доданий: Нові іконки (заповнені шестерні)",
         "zh-cn": "添加:新图标(星和齿轮已填充)"
-      },
-      "1.40.1": {
-        "en": "Fixed issue repo-checker [W8917]",
-        "de": "Fehlerbehebung [W8917]",
-        "ru": "Репо-проверка фиксированного выпуска [W8917]",
-        "pt": "Verificador fixo de emissões [W8917]",
-        "nl": "Repocontrole van vaste emissies [W8917]",
-        "fr": "Révérend d'émission corrigé [W8917]",
-        "it": "Repo-checker problema fisso [W8917]",
-        "es": "Cuestiones fijas de recuperación [W8917]",
-        "pl": "Stała kontrola emisji [W8917]",
-        "uk": "Виправлено проблему repo-checker [W8917]",
-        "zh-cn": "固定发行回购检查器 [W8917]"
       }
     },
     "titleLang": {

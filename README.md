@@ -35,7 +35,7 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.2.0 (2026-12-13)
 - (skvarel) Added: New icons (mower-solid, socket-solid)
 
 ### 2.1.0 (2026-12-10)
@@ -49,9 +49,6 @@
 
 ### 1.42.1 (2026-06-29)
 - (skvarel) Fixed: Repository checker error E0036
-
-### 1.42.0 (2026-05-31)
-- (skvarel) Added: New Icon (brands/github)
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)
