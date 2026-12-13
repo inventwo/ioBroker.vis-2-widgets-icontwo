@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New icons (computer-solid)
+
 ### 2.2.0 (2026-12-13)
 - (skvarel) Added: New icons (mower-solid, socket-solid)
 
