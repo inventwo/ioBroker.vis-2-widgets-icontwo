@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.2.0",
+    "version": "2.3.0",
     "news": {
+      "2.3.0": {
+        "en": "Added: New icons (computer-solid)",
+        "de": "Hinzugefügt: Neue Icons (PC)",
+        "ru": "Добавлено: Новые значки (твердые на компьютере)",
+        "pt": "Adicionado: novos ícones (robustos)",
+        "nl": "Toegevoegd: Nieuwe pictogrammen (computer-solid)",
+        "fr": "Ajoutée : Nouvelles icônes (fiables)",
+        "it": "Aggiunte: nuove icone (fisse)",
+        "es": "Añadido: Nuevos iconos (solo ordenador)",
+        "pl": "Dodano: Nowe ikony (komputer solidny)",
+        "uk": "Додано: Нові іконки (комп'ютер-твердий)",
+        "zh-cn": "新增：新图标（电脑固体）"
+      },
       "2.2.0": {
         "en": "Added: New icons (mower-solid, socket-solid)",
         "de": "Hinzugefügt: Neue Icons (Mower-Solid, Socket-Solid)",
@@ -80,19 +93,6 @@
         "pl": "Dodano: Nowa ikona (marki / github)",
         "uk": "Доданий: Нова ікона (brands/github)",
         "zh-cn": "添加: 新图标( 品牌/ github)"
-      },
-      "1.41.0": {
-        "en": "Added: New icons (star and gear filled)",
-        "de": "Hinzugefügt: Neue Icons (Star und Getriebe gefüllt)",
-        "ru": "Добавлено: Новые значки (звезда и снаряжение заполнены)",
-        "pt": "Adicionado: Novos ícones (estrela e engrenagem preenchidas)",
-        "nl": "Toegevoegd: Nieuwe pictogrammen (ster en versnelling gevuld)",
-        "fr": "Ajouté: Nouvelles icônes (étoile et équipement rempli)",
-        "it": "Aggiunto: Nuove icone (star e ingranaggi riempiti)",
-        "es": "Añadido: Nuevos iconos (estrella y equipo lleno)",
-        "pl": "Dodano: Nowe ikony (gwiazda i bieg wypełniony)",
-        "uk": "Доданий: Нові іконки (заповнені шестерні)",
-        "zh-cn": "添加:新图标(星和齿轮已填充)"
       }
     },
     "titleLang": {

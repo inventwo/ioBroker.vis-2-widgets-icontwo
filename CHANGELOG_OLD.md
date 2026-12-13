@@ -1,4 +1,7 @@
 # Older changes
+## 1.42.1 (2026-06-29)
+- (skvarel) Fixed: Repository checker error E0036
+
 ## 1.42.0 (2026-05-31)
 - (skvarel) Added: New Icon (brands/github)
 
