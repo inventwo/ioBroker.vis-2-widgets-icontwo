@@ -35,7 +35,7 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.4.0 (2026-12-25)
 - (skvarel) Added: New icons (weather-therm-humidity, weather-therm-temperatur)
 
 ### 2.3.0 (2026-12-13)
@@ -49,9 +49,6 @@
 
 ### 2.0.0 (2026-12-09)
 - (skvarel) Added: New iconset (seasonal)
-
-### 1.42.2 (2026-07-05)
-- (skvarel) Fixed: Repository checker warning W3048 (test-command override removed, added test:package)
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)

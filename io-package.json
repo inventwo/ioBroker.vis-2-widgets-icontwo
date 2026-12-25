@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.3.0",
+    "version": "2.4.0",
     "news": {
+      "2.4.0": {
+        "en": "Added: New icons (weather-therm-humidity, weather-therm-temperatur)",
+        "de": "Hinzugefügt: Neue Symbole (Wetter-Thermofeuchte, Wetter-Thermtemperatur)",
+        "ru": "Добавлено: Новые иконки (погод-тепло-влажность, погод-тепло-температура)",
+        "pt": "Adicionado: Novos ícones (clima-terma-umidade, tempo-temperatura)",
+        "nl": "Toegevoegd: Nieuwe pictogrammen (weer-therm-luchtvochtigheid, weer-therm-temperatuur)",
+        "fr": "Ajoutée : Nouvelles icônes (météo-thermique-humidité, météo-température)",
+        "it": "Aggiunte: nuove icone (meteo-umiditá, meteo-temperatur)",
+        "es": "Añadido: Nuevos iconos (clima, humedad, clima, temperatura)",
+        "pl": "Dodano: Nowe ikony (pogoda-ciepła-wilgotność, pogoda-temperatura-temperatura)",
+        "uk": "Додано: Нові іконки (погода-тепла-вологість, погода-тепло-температура)",
+        "zh-cn": "新增：新图标（天气-热-湿度、天气-热-温度）"
+      },
       "2.3.0": {
         "en": "Added: New icons (computer-solid)",
         "de": "Hinzugefügt: Neue Icons (PC)",
@@ -80,19 +93,6 @@
         "pl": "Naprawiono: Błąd kontrolera repozytorium E0036",
         "uk": "Виправлено: Похильність репозиторійного чекера E0036",
         "zh-cn": "固定:仓库检查器错误 E0036"
-      },
-      "1.42.0": {
-        "en": "Added: New Icon (brands/github)",
-        "de": "Hinzugefügt: Neue Icon (Marken/github)",
-        "ru": "Добавлено: New Icon (бренды/гитуб)",
-        "pt": "Adicionado: Novo Ícone (marcas/github)",
-        "nl": "Toegevoegd: Nieuw pictogram (merken/github)",
-        "fr": "Ajouté: Nouvelle icône (marques/github)",
-        "it": "Aggiunto: New Icon (brands/github)",
-        "es": "Añadido: Nuevo icono (marcas/github)",
-        "pl": "Dodano: Nowa ikona (marki / github)",
-        "uk": "Доданий: Нова ікона (brands/github)",
-        "zh-cn": "添加: 新图标( 品牌/ github)"
       }
     },
     "titleLang": {

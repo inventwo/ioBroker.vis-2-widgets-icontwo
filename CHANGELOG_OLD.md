@@ -1,4 +1,7 @@
 # Older changes
+## 1.42.2 (2026-07-05)
+- (skvarel) Fixed: Repository checker warning W3048 (test-command override removed, added test:package)
+
 ## 1.42.1 (2026-06-29)
 - (skvarel) Fixed: Repository checker error E0036
 
