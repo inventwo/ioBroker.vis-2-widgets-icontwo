@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New icons (weather-therm-humidity, weather-therm-temperatur)
+
 ### 2.3.0 (2026-12-13)
 - (skvarel) Added: New icons (computer-solid)
 
