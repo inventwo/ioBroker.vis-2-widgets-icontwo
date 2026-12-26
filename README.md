@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New icons (brands/spotify-siolid)
+
 ### 2.4.0 (2026-12-25)
 - (skvarel) Added: New icons (weather-therm-humidity, weather-therm-temperatur)
 
