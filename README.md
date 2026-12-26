@@ -35,7 +35,7 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.5.0 (2026-12-26)
 - (skvarel) Added: New icons (brands/spotify-solid)
 
 ### 2.4.0 (2026-12-25)
@@ -49,9 +49,6 @@
 
 ### 2.1.0 (2026-12-10)
 - (skvarel) Added: New seasonal icons (xmas, newyear, summer)
-
-### 2.0.0 (2026-12-09)
-- (skvarel) Added: New iconset (seasonal)
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)

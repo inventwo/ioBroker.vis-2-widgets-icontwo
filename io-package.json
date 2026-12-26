@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.4.0",
+    "version": "2.5.0",
     "news": {
+      "2.5.0": {
+        "en": "Added: New icons (brands/spotify-solid)",
+        "de": "Hinzugefügt: Neue Icons (Marken/Spotify)",
+        "ru": "Добавлено: Новые иконки (бренды/spotify-solid)",
+        "pt": "Adição de novos ícones (brands/spotify-solid)",
+        "nl": "Toegevoegd: Nieuwe pictogrammen (merken/spotify-solid)",
+        "fr": "Ajouté : New icons (brands/Spotify-Solid)",
+        "it": "Aggiunte: nuove icone (brands/spotify-solid)",
+        "es": "Añadido: Nuevos iconos (marcas/Spotify)",
+        "pl": "Dodano: Nowe ikony (marki/spotify-solid)",
+        "uk": "Додано: нові іконки (бренди/spotify-solid)",
+        "zh-cn": "新增：新图标（品牌/spotify-solid）"
+      },
       "2.4.0": {
         "en": "Added: New icons (weather-therm-humidity, weather-therm-temperatur)",
         "de": "Hinzugefügt: Neue Symbole (Wetter-Thermofeuchte, Wetter-Thermtemperatur)",
@@ -80,19 +93,6 @@
         "pl": "Naprawiono: Ostrzeżenie modułu sprawdzającego repozytorium W3048 (usunięto nadpisanie polecenia test, dodano test:package)",
         "uk": "Виправлено: попередження перевірки репозиторію W3048 (видалено перевизначення команди test, додано test:package).",
         "zh-cn": "已修复：存储库检查器警告 W3048（移除 test-command 覆盖，添加 test:package）"
-      },
-      "1.42.1": {
-        "en": "Fixed: Repository checker error E0036",
-        "de": "Fehler behoben: Repository Checker Error E0036",
-        "ru": "Исправлено: ошибка проверки хранилища E0036",
-        "pt": "Corrigido: Erro do verificador do repositório E0036",
-        "nl": "Fixed: Repository checker fout E0036",
-        "fr": "Correction : Erreur de vérification du dépôt E0036",
-        "it": "Risolto: Errore di errore di archiviazione E0036",
-        "es": "Corregido: Error de control de depósito E0036",
-        "pl": "Naprawiono: Błąd kontrolera repozytorium E0036",
-        "uk": "Виправлено: Похильність репозиторійного чекера E0036",
-        "zh-cn": "固定:仓库检查器错误 E0036"
       }
     },
     "titleLang": {

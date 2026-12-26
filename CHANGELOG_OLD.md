@@ -1,4 +1,7 @@
 # Older changes
+## 2.0.0 (2026-12-09)
+- (skvarel) Added: New iconset (seasonal)
+
 ## 1.42.2 (2026-07-05)
 - (skvarel) Fixed: Repository checker warning W3048 (test-command override removed, added test:package)
 
