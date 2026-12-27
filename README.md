@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Added: New icons (light-bulb-solid & water-pump-solid)
+  
 ### 2.5.0 (2026-12-26)
 - (skvarel) Added: New icons (brands/spotify-solid)
 
