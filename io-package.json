@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.5.0",
+    "version": "2.6.0",
     "news": {
+      "2.6.0": {
+        "en": "Added: New icons (light-bulb-solid & water-pump-solid)",
+        "de": "Hinzugefügt: Neue Symbole (Glühbirne und Wasserpumpe)",
+        "ru": "Добавлено: Новые иконки (лампочка — сплошная, водяная помпа — сплошная)",
+        "pt": "Adicionado: novos ícones (lâmpada sólida e bomba de água)",
+        "nl": "Toegevoegd: Nieuwe pictogrammen (vaste lamp en vaste waterpomp)",
+        "fr": "Ajoutée : Nouvelles icônes (plein ampoule et pompe à eau)",
+        "it": "Aggiunte: nuove icone (a lampadina e a pompa d'acqua)",
+        "es": "Añadido: Nuevos iconos (bombilla fija y bomba de agua)",
+        "pl": "Dodano: Nowe ikony (żarówka-stałe i woda-pompa-ciało stałe)",
+        "uk": "Додано: Нові значки (лампочка-тверда і водяний насос-твердий)",
+        "zh-cn": "新增：新图标（灯泡固体和水泵固体）"
+      },
       "2.5.0": {
         "en": "Added: New icons (brands/spotify-solid)",
         "de": "Hinzugefügt: Neue Icons (Marken/Spotify)",
@@ -80,19 +93,6 @@
         "pl": "Dodano: Nowy ikonset (sezonowy)",
         "uk": "Додано: Нова іконка (сезонна)",
         "zh-cn": "新增：新图标集（季节性）"
-      },
-      "1.42.2": {
-        "en": "Fixed: Repository checker warning W3048 (test-command override removed, added test:package)",
-        "de": "Behoben: Warnung W3048 des Repository-Prüfers (Testbefehl-Überschreibung entfernt, Test:Paket hinzugefügt)",
-        "ru": "Исправлено: Предупреждение проверки репозитория W3048 (удалено переопределение команды test, добавлен test:package)",
-        "pt": "Corrigido: Aviso W3048 do verificador de repositório (substituição do comando de teste removida, pacote de teste adicionado)",
-        "nl": "Opgelost: Waarschuwing W3048 van de repositorychecker (override van testopdracht verwijderd, test:package toegevoegd)",
-        "fr": "Corrigé : Avertissement W3048 du vérificateur de dépôt (remplacement de la commande de test supprimé, ajout de test:package)",
-        "it": "Risolto: avviso W3048 del controllo del repository (sovrascrittura del comando test rimossa, aggiunto test:package)",
-        "es": "Corregido: Advertencia del verificador de repositorio W3048 (se eliminó la anulación del comando de prueba y se agregó test:package).",
-        "pl": "Naprawiono: Ostrzeżenie modułu sprawdzającego repozytorium W3048 (usunięto nadpisanie polecenia test, dodano test:package)",
-        "uk": "Виправлено: попередження перевірки репозиторію W3048 (видалено перевизначення команди test, додано test:package).",
-        "zh-cn": "已修复：存储库检查器警告 W3048（移除 test-command 覆盖，添加 test:package）"
       }
     },
     "titleLang": {
