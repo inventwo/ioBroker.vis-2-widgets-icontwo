@@ -35,6 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Modified: Copyright year
+  
 ### 2.6.0 (2026-12-27)
 - (skvarel) Added: New icons (light-bulb-solid & water-pump-solid)
 
@@ -57,7 +60,7 @@
 
 The MIT License (MIT)
 
-Copyright (c) 2026 skvarel • <sk@inventwo.com>
+Copyright (c) 2027 skvarel • <sk@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
