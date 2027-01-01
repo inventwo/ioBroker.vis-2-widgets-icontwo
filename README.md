@@ -35,9 +35,9 @@
 <!--
 	### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 2.6.1 (2027-01-01)
 - (skvarel) Modified: Copyright year
-  
+
 ### 2.6.0 (2026-12-27)
 - (skvarel) Added: New icons (light-bulb-solid & water-pump-solid)
 
@@ -49,9 +49,6 @@
 
 ### 2.3.0 (2026-12-13)
 - (skvarel) Added: New icons (computer-solid)
-
-### 2.2.0 (2026-12-13)
-- (skvarel) Added: New icons (mower-solid, socket-solid)
 
 ## Older changes
 - [CHANGELOG_OLD.md](CHANGELOG_OLD.md)

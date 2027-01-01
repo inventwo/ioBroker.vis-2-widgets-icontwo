@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widgets-icontwo",
-    "version": "2.6.0",
+    "version": "2.6.1",
     "news": {
+      "2.6.1": {
+        "en": "Modified: Copyright year",
+        "de": "Geändert: Copyright-Jahr",
+        "ru": "Изменено: год авторского права",
+        "pt": "Alterado: Ano do copyright",
+        "nl": "Gewijzigd: Jaar van het auteursrecht",
+        "fr": "Modifié : Année du copyright",
+        "it": "Modificato: Copyright",
+        "es": "Modificado: año de copyright",
+        "pl": "Zmodyfikowany: Rok praw autorskich",
+        "uk": "Змінено: Рік авторського права",
+        "zh-cn": "已修改：版权年份"
+      },
       "2.6.0": {
         "en": "Added: New icons (light-bulb-solid & water-pump-solid)",
         "de": "Hinzugefügt: Neue Symbole (Glühbirne und Wasserpumpe)",
@@ -80,19 +93,6 @@
         "pl": "Dodano: Nowe ikony sezonowe (Boże Narodzenie, Nowy Rok, Lato)",
         "uk": "Додано: Нові сезонні іконки (Різдво, Новий рік, літо)",
         "zh-cn": "新增：新的季节性图标（圣诞节、新年、夏季）"
-      },
-      "2.0.0": {
-        "en": "Added: New iconset (seasonal)",
-        "de": "Neu: Neues Iconset (saisonal)",
-        "ru": "Добавлено: Новый набор иконок (сезонный)",
-        "pt": "Adicionado: novo ícone (sazonal)",
-        "nl": "Toegevoegd: Nieuwe iconset (seizoensgebonden)",
-        "fr": "Ajouté : New iconset (saisonnier)",
-        "it": "Aggiunto: nuovo iconset",
-        "es": "Añadido: Nuevo iconoset (de temporada)",
-        "pl": "Dodano: Nowy ikonset (sezonowy)",
-        "uk": "Додано: Нова іконка (сезонна)",
-        "zh-cn": "新增：新图标集（季节性）"
       }
     },
     "titleLang": {
